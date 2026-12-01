@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support request (help with your setup)
+    url: https://quietbell.github.io/zoom-support.html
+    about: Private help from Quietbell by e-mail. First response within two business days.
+  - name: Security issue
+    url: https://quietbell.github.io/support.html#security
+    about: Report security issues privately by e-mail, never in a public issue.
+  - name: Documentation
+    url: https://quietbell.github.io/zoom.html
+    about: Setup steps, options and troubleshooting.

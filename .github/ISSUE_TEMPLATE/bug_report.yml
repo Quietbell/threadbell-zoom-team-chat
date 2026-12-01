@@ -1,0 +1,37 @@
+name: Bug report
+description: Something in the app does not work as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everything posted here is public. Never paste a Zoom endpoint URL, a verification token or customer data.
+        For help with your own setup, use the [support request page](https://quietbell.github.io/zoom-support.html) instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in the app?
+      options:
+        - "Rules"
+        - "Digests"
+        - "Personal alerts (Threadbell: My Zoom alerts)"
+        - "Jira Automation action"
+        - "Delivery log"
+        - "Other"
+  - type: input
+    id: when
+    attributes:
+      label: When did it happen?
+      description: Date, time and time zone.
+  - type: textarea
+    id: log
+    attributes:
+      label: Reason shown in the Delivery log
+      description: Copy the error reason from the app's Delivery log tab, if any.
